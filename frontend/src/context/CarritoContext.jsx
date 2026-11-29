@@ -39,7 +39,6 @@ export function CarritoProvider({ children }) {
   return <CarritoContext.Provider value={valor}>{children}</CarritoContext.Provider>;
 }
 
-// eslint-disable-next-line react-refresh/only-export-components
 export function useCarrito() {
   return useContext(CarritoContext);
 }
