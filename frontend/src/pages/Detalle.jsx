@@ -245,7 +245,7 @@ function FichaCasa({ id }) {
           {casa.estado === 'RESERVADA' && !miReserva && (
             <p className="text-secondary">Otro cliente la tiene reservada. Si no la compra en 24 horas, vuelve a estar disponible.</p>
           )}
-          {casa.estado === 'VENDIDA' && <p className="text-secondary">Esta casa ya tiene nuevos dueños… vivos o no.</p>}
+          {casa.estado === 'VENDIDA' && <p className="text-secondary">Esta casa ya tiene nuevos dueños, vivos o no.</p>}
 
           <Link to="/productos" className="btn-enlace chico secundario">Volver a propiedades</Link>
         </div>

@@ -9,7 +9,7 @@ const hitos = [
   },
   {
     anio: '1988',
-    texto: 'El Ex Hospital San Judas, cerrado desde 1978, se suma a nuestro catálogo. Sigue siendo nuestra propiedad más visitada… de noche.',
+    texto: 'El Ex Hospital San Judas, cerrado desde 1978, se suma a nuestro catálogo. Sigue siendo nuestra propiedad más visitada, de noche.',
   },
   {
     anio: '2026',
@@ -39,7 +39,7 @@ export default function Nosotros() {
           </p>
           <p className="mb-0">
             Hoy tenemos presencia en distintas regiones del país y un equipo de médiums, tasadores
-            y agentes inmobiliarios que trabajan en conjunto para encontrar el hogar ideal… y a sus
+            y agentes inmobiliarios que trabajan en conjunto para encontrar el hogar ideal y a sus
             residentes de siempre.
           </p>
         </div>

@@ -93,7 +93,7 @@ export default function Registro() {
                 onChange={handleChange} errores={errores} />
 
               <button type="submit" className="btn btn-warning w-100 mt-3" disabled={enviando}>
-                {enviando ? 'Creando cuenta…' : 'Registrarse'}
+                {enviando ? 'Creando cuenta' : 'Registrarse'}
               </button>
             </form>
           </div>

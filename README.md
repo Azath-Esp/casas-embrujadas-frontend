@@ -2,7 +2,7 @@
 
 ![Pruebas del frontend](https://github.com/Azath-Esp/casas-embrujadas-frontend/actions/workflows/frontend.yml/badge.svg)
 
-Tienda web de lugares embrujados reales de Chile: casonas, palacios, faros, pueblos salitreros y cuevas con historia… y con residentes que no figuran en la escritura.
+Tienda web de lugares embrujados reales de Chile: casonas, palacios, faros, pueblos salitreros y cuevas con historia, y con residentes que no figuran en la escritura.
 
 Proyecto de la asignatura DSY1104 Desarrollo Full Stack II, Duoc UC.
 
@@ -81,7 +81,7 @@ GitHub Actions ejecuta lint, pruebas y build en cada push y Pull Request a `main
 frontend/
 ├── public/img/              Portada, casos del blog e ilustración de respaldo
 ├── src/
-│   ├── components/          Barra, tarjetas, mapa, linterna, cuenta regresiva…
+│   ├── components/          Barra, tarjetas, mapa, linterna, cuenta regresiva y otros
 │   ├── context/             Sesión, carrito y preferencias
 │   ├── hooks/               useFavoritos
 │   ├── pages/               Tienda, cuenta del cliente y panel (pages/panel)

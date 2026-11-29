@@ -169,7 +169,7 @@ export default function Carrito() {
             {esCliente && (
               <button type="button" className="btn btn-warning w-100" onClick={() => confirmarCompra(comprables)}
                 disabled={enviando || comprables.length === 0 || noDisponibles.length > 0}>
-                {enviando ? 'Procesando…' : 'Confirmar compra'}
+                {enviando ? 'Procesando' : 'Confirmar compra'}
               </button>
             )}
           </aside>
