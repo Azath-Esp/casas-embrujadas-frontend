@@ -18,7 +18,6 @@ function formatPrecio(numero) {
   return "$" + numero.toLocaleString("es-CL");
 }
 
-// --- Agregar productos (tarjetas de productos.html y botón de detalle-producto.html) ---
 document.querySelectorAll('button.boton[type="button"][data-id], #btn-anadir').forEach(boton => {
   boton.addEventListener("click", function () {
     const id = this.dataset.id;
@@ -36,7 +35,6 @@ document.querySelectorAll('button.boton[type="button"][data-id], #btn-anadir').f
   });
 });
 
-// --- Quitar un producto del carrito (una unidad a la vez) ---
 function quitarDelCarrito(id) {
   const index = carrito.indexOf(id);
   if (index !== -1) {
@@ -54,10 +52,9 @@ function vaciarCarrito() {
   renderizarListaCarrito();
 }
 
-// --- Dibujar la lista del carrito (solo hace algo si existe #lista-carrito, o sea en carrito.html) ---
 function renderizarListaCarrito() {
   const contenedor = document.getElementById("lista-carrito");
-  if (!contenedor) return; // esta página no tiene carrito.html, no hacemos nada más
+  if (!contenedor) return;
 
   const vacio = document.getElementById("carrito-vacio");
   const resumen = document.getElementById("carrito-resumen");
@@ -72,7 +69,6 @@ function renderizarListaCarrito() {
   vacio.style.display = "none";
   resumen.style.display = "block";
 
-  // Agrupar por id para mostrar cantidad
   const conteo = {};
   carrito.forEach(id => {
     conteo[id] = (conteo[id] || 0) + 1;
@@ -113,7 +109,6 @@ function renderizarListaCarrito() {
 
   document.getElementById("carrito-total").textContent = "Total: " + formatPrecio(total);
 
-  // Conectar los botones "Quitar" recién creados
   contenedor.querySelectorAll("button[data-quitar]").forEach(boton => {
     boton.addEventListener("click", function () {
       quitarDelCarrito(this.dataset.quitar);

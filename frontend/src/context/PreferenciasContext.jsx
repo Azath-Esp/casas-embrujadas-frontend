@@ -43,7 +43,6 @@ export function PreferenciasProvider({ children }) {
   return <PreferenciasContext.Provider value={valor}>{children}</PreferenciasContext.Provider>;
 }
 
-// eslint-disable-next-line react-refresh/only-export-components
 export function usePreferencias() {
   return useContext(PreferenciasContext);
 }

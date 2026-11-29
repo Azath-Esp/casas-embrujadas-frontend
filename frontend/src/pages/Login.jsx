@@ -56,7 +56,7 @@ export default function Login() {
               <CampoFormulario etiqueta="Contraseña" nombre="contrasena" tipo="password"
                 valor={datos.contrasena} onChange={handleChange} error={errores.contrasena} />
               <button type="submit" className="btn btn-warning w-100 mt-3" disabled={enviando}>
-                {enviando ? 'Entrando…' : 'Entrar'}
+                {enviando ? 'Entrando' : 'Entrar'}
               </button>
             </form>
 

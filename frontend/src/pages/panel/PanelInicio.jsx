@@ -9,7 +9,7 @@ export default function PanelInicio() {
   if (rol !== 'ADMIN') return <Navigate to="/panel/productos" replace />;
 
   return (
-    <Suspense fallback={<p className="text-secondary" aria-busy="true">Cargando dashboard…</p>}>
+    <Suspense fallback={<p className="text-secondary" aria-busy="true">Cargando dashboard</p>}>
       <Dashboard />
     </Suspense>
   );

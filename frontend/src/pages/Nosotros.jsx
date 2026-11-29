@@ -1,4 +1,3 @@
-// Hitos de la línea de tiempo. Los datos son inventados, como toda la empresa
 const hitos = [
   {
     anio: '1899',
@@ -10,7 +9,7 @@ const hitos = [
   },
   {
     anio: '1988',
-    texto: 'El Ex Hospital San Judas, cerrado desde 1978, se suma a nuestro catálogo. Sigue siendo nuestra propiedad más visitada… de noche.',
+    texto: 'El Ex Hospital San Judas, cerrado desde 1978, se suma a nuestro catálogo. Sigue siendo nuestra propiedad más visitada, de noche.',
   },
   {
     anio: '2026',
@@ -30,7 +29,6 @@ export default function Nosotros() {
         </div>
       </section>
 
-      {/* maxWidth en "ch" (ancho de un carácter) deja ~65 letras por línea, se lee más cómodo */}
       <section className="container py-5">
         <div style={{ maxWidth: '65ch' }}>
           <h2 className="mb-3">Cómo empezó todo</h2>
@@ -41,13 +39,12 @@ export default function Nosotros() {
           </p>
           <p className="mb-0">
             Hoy tenemos presencia en distintas regiones del país y un equipo de médiums, tasadores
-            y agentes inmobiliarios que trabajan en conjunto para encontrar el hogar ideal… y a sus
+            y agentes inmobiliarios que trabajan en conjunto para encontrar el hogar ideal y a sus
             residentes de siempre.
           </p>
         </div>
       </section>
 
-      {/* <ol> porque la historia va en orden; los puntos y la línea vertical son puro CSS (.linea-tiempo) */}
       <section className="container pb-5">
         <h2 className="mb-4">Nuestra historia</h2>
         <ol className="linea-tiempo list-unstyled">

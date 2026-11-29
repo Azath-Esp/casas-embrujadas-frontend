@@ -14,7 +14,7 @@ export default function NoEncontrada() {
         <text x="110" y="70" textAnchor="middle" className="ilustracion__signo">?</text>
       </svg>
       <p className="pagina-error__codigo">404</p>
-      <h1>Esta habitación no existe… o no quiere que la encuentres</h1>
+      <h1>Esta habitación no existe o no quiere que la encuentres</h1>
       <p className="lead text-secondary mb-4">Revisa la dirección o vuelve a un lugar conocido.</p>
       <div className="d-flex justify-content-center flex-wrap gap-2">
         <button type="button" className="btn btn-outline-light" onClick={() => navigate(-1)}>Volver</button>
