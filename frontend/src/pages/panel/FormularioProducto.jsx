@@ -159,7 +159,7 @@ function Formulario({ id }) {
           {errores.idsCategorias && <p className="small text-danger mt-1 mb-0">{errores.idsCategorias}</p>}
         </fieldset>
         <div className="d-flex gap-2">
-          <button type="submit" className="btn btn-warning" disabled={enviando}>{enviando ? 'Guardando…' : esNueva ? 'Crear casa' : 'Guardar cambios'}</button>
+          <button type="submit" className="btn btn-warning" disabled={enviando}>{enviando ? 'Guardando' : esNueva ? 'Crear casa' : 'Guardar cambios'}</button>
           <Link to="/panel/productos" className="btn btn-outline-light">Volver</Link>
         </div>
       </form>

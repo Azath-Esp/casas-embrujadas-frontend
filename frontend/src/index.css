@@ -1,12 +1,3 @@
-/*
-  Estilos propios de Casas Embrujadas, encima de Bootstrap.
-  Casi todo se hace cambiando las variables CSS de Bootstrap (--bs-...) en vez de pelear con sus clases.
-  Todos los colores y fuentes salen de las variables --ce-... del bloque :root de abajo:
-  para cambiar la paleta se cambia ahí y no en cada regla.
-*/
-
-/* ==== Paleta y fuentes del sitio ==== */
-
 :root {
   --ce-fondo: #0f0a16;
   --ce-fondo-rgb: 15 10 22;
@@ -35,9 +26,6 @@
   --fuente-texto: 'Crimson Pro Variable', Georgia, serif;
 }
 
-/* ==== Bootstrap con la paleta del sitio ==== */
-
-/* data-bs-theme="dark" está en index.html; acá cambiamos los colores que Bootstrap trae para ese modo */
 [data-bs-theme="dark"] {
   --bs-body-bg: var(--ce-fondo);
   --bs-body-color: var(--ce-texto);
@@ -48,7 +36,6 @@
   --bs-link-hover-color-rgb: 125, 252, 188;
 }
 
-/* Cinzel, letras de inscripción clásica, para títulos, botones y logo */
 h1, h2, h3, .h1, .h2, .h3, .h4, .h5, .display-6,
 .navbar-brand, .card-title {
   font-family: var(--fuente-titulos);
@@ -56,12 +43,10 @@ h1, h2, h3, .h1, .h2, .h3, .h4, .h5, .display-6,
   letter-spacing: 0.04em;
 }
 
-/* color de respaldo de los h1; el degradado verde a violeta está en «Estilo», al final */
 h1, .h1 {
   color: var(--ce-acento);
 }
 
-/* Para las cifras de los precios usamos la fuente del texto, con números alineados y del mismo ancho */
 .precio-destacado,
 .precio-tarjeta,
 .item-carrito__subtotal,
@@ -71,9 +56,6 @@ h1, .h1 {
   font-variant-numeric: lining-nums tabular-nums;
 }
 
-/* ==== Navbar ==== */
-
-/* !important porque bg-dark de Bootstrap también lo usa */
 .bg-dark {
   background-color: var(--ce-morado) !important;
 }
@@ -89,9 +71,6 @@ h1, .h1 {
   color: var(--ce-acento) !important;
 }
 
-/* Menú en celular. Como lo abre React (clase .show) y no el JS de Bootstrap,
-   la animación la hacemos nosotros: crece de max-height 0 a 400px.
-   visibility: hidden es para que no se pueda llegar a los enlaces con Tab estando cerrado */
 @media (max-width: 1199.98px) {
   .navbar-collapse.collapse {
     display: block;
@@ -107,8 +86,6 @@ h1, .h1 {
   }
 }
 
-/* ==== Botones ==== */
-
 .btn {
   font-family: var(--fuente-titulos);
   font-weight: 400;
@@ -119,7 +96,6 @@ h1, .h1 {
               box-shadow 0.25s, outline-offset 0.25s;
 }
 
-/* el botón principal: usamos btn-warning de Bootstrap pero en naranjo en vez de amarillo */
 .btn-warning {
   --bs-btn-bg: var(--ce-acento);
   --bs-btn-border-color: var(--ce-acento);
@@ -133,7 +109,7 @@ h1, .h1 {
 .btn-warning:hover {
   box-shadow: 0 0 18px rgb(var(--ce-acento-rgb) / 0.45);
 }
-/* "marco" fino alrededor de los botones grandes (los chicos del navbar no lo llevan) */
+
 .btn-warning:not(.btn-sm) {
   outline: 1px solid rgb(var(--ce-acento-rgb) / 0.55);
   outline-offset: 3px;
@@ -142,8 +118,6 @@ h1, .h1 {
   outline-offset: 5px;
 }
 
-/* botones secundarios: transparentes, borde lavanda y naranjo al pasar el mouse.
-   outline-dark se veía negro sobre negro en modo oscuro, por eso también se cambia */
 .btn-outline-light,
 .btn-outline-dark {
   --bs-btn-color: var(--ce-texto);
@@ -157,15 +131,12 @@ h1, .h1 {
   --bs-btn-active-border-color: var(--ce-acento);
 }
 
-/* contorno blanco cuando se navega con teclado */
 .btn:focus-visible {
   outline: 2px solid var(--ce-foco);
   outline-offset: 3px;
   box-shadow: none;
 }
 
-/* .btn-enlace: los "botones" que en realidad son enlaces (Ver detalle, Ver propiedades...).
-   Texto con una línea abajo que se alarga al pasar el mouse; la línea es el ::after */
 .btn-enlace {
   display: inline-block;
   position: relative;
@@ -176,7 +147,7 @@ h1, .h1 {
   text-decoration: none;
   background: none;
   border: 0;
-  cursor: pointer; /* por si se usa en un <button>, como "Vaciar carrito" */
+  cursor: pointer;
 }
 .btn-enlace::after {
   content: '';
@@ -185,7 +156,7 @@ h1, .h1 {
   bottom: 0;
   width: 40%;
   height: 1px;
-  background: currentColor; /* toma el color del texto, así cambia junto con él */
+  background: currentColor;
   transition: width 0.35s ease;
 }
 .btn-enlace:hover,
@@ -210,9 +181,6 @@ h1, .h1 {
   font-size: 1.1rem;
 }
 
-/* ==== Formularios ==== */
-
-/* el foco de Bootstrap es azul, lo dejamos naranjo. Si el campo tiene error el brillo sigue rojo */
 .form-control:focus,
 .form-select:focus {
   border-color: var(--ce-acento);
@@ -223,15 +191,11 @@ h1, .h1 {
   box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.3);
 }
 
-/* tarjetas de Bootstrap (formularios y blogs) un poco más claras que el fondo */
 .card {
   --bs-card-bg: var(--ce-superficie-2);
   --bs-card-border-color: var(--ce-borde);
 }
 
-/* ==== Home ==== */
-
-/* la foto de fondo con un degradado oscuro hacia la izquierda, donde va el texto */
 .hero-home {
   min-height: 75vh;
   display: flex;
@@ -241,7 +205,7 @@ h1, .h1 {
     url('/img/hero-mansion.jpg') center / cover;
 }
 .hero-home h1 {
-  font-size: clamp(2.6rem, 6vw, 4.8rem); /* crece con la pantalla pero con mínimo y máximo */
+  font-size: clamp(2.6rem, 6vw, 4.8rem);
   line-height: 1.05;
   max-width: 11ch;
 }
@@ -250,7 +214,7 @@ h1, .h1 {
   font-size: 1.15rem;
   color: var(--ce-texto-claro);
 }
-/* el texto del hero aparece suave al cargar, solo si la persona no desactivó las animaciones */
+
 @media (prefers-reduced-motion: no-preference) {
   .hero-home .contenido {
     animation: aparecer 1.4s ease-out both;
@@ -291,7 +255,6 @@ h1, .h1 {
   flex-shrink: 0;
 }
 
-/* "ficha" con ubicación y precio (Home y Detalle) */
 .ficha dt {
   color: var(--ce-texto-suave);
   font-weight: normal;
@@ -301,14 +264,12 @@ h1, .h1 {
   font-size: 1.1rem;
   margin-bottom: 0.75rem;
 }
-/* va con .ficha delante porque si no ".ficha dd" le ganaba y el precio quedaba chico */
+
 .ficha .precio-destacado,
 .precio-destacado {
   font-size: 1.2rem;
   color: var(--ce-acento);
 }
-
-/* ==== Catálogo y tarjetas de propiedad ==== */
 
 .cabecera-catalogo {
   background: linear-gradient(180deg, var(--ce-morado) 0%, var(--ce-fondo) 100%);
@@ -327,7 +288,7 @@ h1, .h1 {
 .tarjeta-propiedad:hover {
   border-color: var(--ce-acento);
 }
-/* overflow: hidden para que el zoom de la foto no se salga de la tarjeta */
+
 .tarjeta-propiedad__imagen {
   position: relative;
   display: block;
@@ -342,7 +303,7 @@ h1, .h1 {
 .tarjeta-propiedad:hover .tarjeta-propiedad__imagen img {
   transform: scale(1.05);
 }
-/* la ubicación va encima de la foto, con sombra degradada para que se lea */
+
 .tarjeta-propiedad__ubicacion {
   position: absolute;
   left: 0;
@@ -358,8 +319,6 @@ h1, .h1 {
   color: var(--ce-acento);
 }
 
-/* ==== Detalle de propiedad ==== */
-
 .detalle-imagen {
   width: 100%;
   aspect-ratio: 16 / 10;
@@ -368,7 +327,7 @@ h1, .h1 {
   border-radius: 4px;
   box-shadow: 0 24px 48px rgba(0, 0, 0, 0.55);
 }
-/* las miniaturas no activas quedan medio transparentes; la elegida, con borde naranjo */
+
 .detalle-miniatura {
   padding: 0;
   border: 2px solid transparent;
@@ -396,9 +355,6 @@ h1, .h1 {
   outline-offset: 2px;
 }
 
-/* ==== Carrito ==== */
-
-/* flex-wrap para que en celular la fila se reparta en dos líneas en vez de apretarse */
 .item-carrito {
   flex-wrap: wrap;
   padding: 1rem 0;
@@ -423,7 +379,7 @@ h1, .h1 {
   min-width: 9rem;
   font-size: 1.1rem;
 }
-/* sticky: el resumen se queda visible al hacer scroll, dentro de su columna */
+
 .resumen-carrito {
   position: sticky;
   top: calc(var(--alto-barra) + 1rem);
@@ -433,7 +389,6 @@ h1, .h1 {
   border-radius: 6px;
 }
 
-/* contador − 1 + en forma de cápsula */
 .contador {
   display: inline-flex;
   align-items: center;
@@ -469,8 +424,6 @@ h1, .h1 {
   font-size: 0.9rem;
 }
 
-/* ==== Nosotros: línea de tiempo ==== */
-
 .linea-tiempo {
   margin-left: 0.5rem;
   padding-left: 1.75rem;
@@ -484,7 +437,7 @@ h1, .h1 {
 .linea-tiempo li:last-child {
   padding-bottom: 0;
 }
-/* el circulito naranjo de cada hito, centrado sobre la línea vertical */
+
 .linea-tiempo li::before {
   content: '';
   position: absolute;
@@ -506,8 +459,6 @@ h1, .h1 {
   background: var(--ce-superficie);
   border-left: 3px solid var(--ce-acento);
 }
-
-/* ==== Footer ==== */
 
 .pie {
   background: var(--ce-morado);
@@ -539,9 +490,6 @@ h1, .h1 {
   opacity: 1;
 }
 
-/* ==== Menos movimiento ==== */
-
-/* si la persona tiene desactivadas las animaciones en su sistema, las apagamos */
 @media (prefers-reduced-motion: reduce) {
   .navbar-collapse.collapse,
   .tarjeta-propiedad__imagen img,
@@ -549,8 +497,6 @@ h1, .h1 {
     transition: none;
   }
 }
-
-/* ==== Páginas de error y Mi cuenta ==== */
 
 .pagina-error {
   max-width: 640px;
@@ -645,8 +591,6 @@ h1, .h1 {
   margin: 0;
   overflow-wrap: anywhere;
 }
-
-/* ==== Tienda conectada ==== */
 
 .tarjeta-propiedad.seleccionada {
   border-color: var(--ce-acento);
@@ -846,8 +790,6 @@ h1, .h1 {
   }
 }
 
-/* ==== Mapa ==== */
-
 .mapa-casas {
   width: 100%;
   border: 1px solid var(--bs-border-color);
@@ -944,7 +886,6 @@ h1, .h1 {
   border-radius: 4px;
 }
 
-
 .lista-mapa summary {
   cursor: pointer;
   color: var(--bs-link-color);
@@ -956,8 +897,6 @@ h1, .h1 {
   justify-content: center;
   color: var(--bs-secondary-color);
 }
-
-/* ==== Panel de administración ==== */
 
 .panel-menu {
   position: sticky;
@@ -1107,8 +1046,6 @@ h1, .h1 {
   color: var(--ce-texto);
 }
 
-/* ==== Foco visible, modo linterna y sonido ==== */
-
 :focus-visible {
   outline: 2px solid var(--ce-acento);
   outline-offset: 2px;
@@ -1188,8 +1125,6 @@ h1, .h1 {
     animation: none;
   }
 }
-
-/* ==== Estilo: aurora, vidrio y brillo espectral ==== */
 
 body {
   background:

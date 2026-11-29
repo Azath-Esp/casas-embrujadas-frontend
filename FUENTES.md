@@ -30,10 +30,12 @@ Los lugares, leyendas y fotos de las casas los entrega la API; sus fuentes y lic
 
 | Archivo | Uso | Origen y licencia |
 |---|---|---|
-| `public/img/hero-mansion.jpg` | Portada | COMPLETAR |
-| `public/img/caso-curioso-1.jpg` y `-grande.jpg` | Caso del blog 1 | COMPLETAR |
-| `public/img/caso-curioso-2.jpg` y `-grande.jpg` | Caso del blog 2 | COMPLETAR |
+| `public/img/hero-mansion.jpg` | Portada | Ilustración generada con inteligencia artificial para el proyecto; sin autor ni licencia externos |
+| `public/img/caso-curioso-1.jpg` y `-grande.jpg` | Caso del blog 1 | Ilustración generada con inteligencia artificial para el proyecto; sin autor ni licencia externos |
+| `public/img/caso-curioso-2.jpg` y `-grande.jpg` | Caso del blog 2 | Ilustración generada con inteligencia artificial para el proyecto; sin autor ni licencia externos |
 | `public/img/placeholder-casa.svg` | Casas sin foto libre | Ilustración propia del proyecto |
+
+Las imágenes de la carpeta `img/` de la raíz del repositorio pertenecen al sitio estático de la EP1 (portada, casos del blog y tarjetas de ejemplo). Son ilustraciones generadas con inteligencia artificial para el proyecto, sin autor ni licencia externos.
 
 ## Audio
 

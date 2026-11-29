@@ -71,7 +71,7 @@ export default function Comparar() {
   return (
     <div className="container py-5">
       <h1 className="mb-2">Comparar casas</h1>
-      <p className="text-secondary">★ marca la mejor de cada fila: la más barata, la más grande, la más embrujada…</p>
+      <p className="text-secondary">★ marca la mejor de cada fila: la más barata, la más grande, la más embrujada.</p>
       <div className="table-responsive">
         <table className="table table-dark tabla-comparar align-middle">
           <thead>

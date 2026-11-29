@@ -48,7 +48,7 @@ export default function App() {
       <Navbar />
 
       <main className="flex-grow-1">
-        <Suspense fallback={<p className="container py-5 text-secondary" aria-busy="true">Cargando…</p>}>
+        <Suspense fallback={<p className="container py-5 text-secondary" aria-busy="true">Cargando</p>}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/productos" element={<Productos />} />

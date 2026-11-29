@@ -23,7 +23,7 @@ export default function BotonPdf({ idBoleta, className = 'btn btn-outline-light 
   return (
     <>
       <button type="button" className={className} onClick={descargar} disabled={descargando}>
-        {descargando ? 'Preparando PDF…' : 'Descargar boleta (PDF)'}
+        {descargando ? 'Preparando PDF' : 'Descargar boleta (PDF)'}
       </button>
       {error && <p className="small text-danger mt-1 mb-0">{error}</p>}
     </>

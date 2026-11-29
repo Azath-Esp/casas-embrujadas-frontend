@@ -1,8 +1,6 @@
 import { Link } from 'react-router-dom';
 import { blogs } from '../data/blogs';
 
-// Lista de casos curiosos. Los textos están en data/blogs.js, así que agregar un caso
-// nuevo es solo sumar un objeto a ese arreglo
 export default function Blogs() {
   return (
     <div className="container py-5">
@@ -11,7 +9,6 @@ export default function Blogs() {
         <div className="col-12 col-lg-9">
           {blogs.map((b) => (
             <div className="card mb-4 shadow-sm" key={b.id}>
-              {/* en celular la foto queda arriba del texto; desde tablet quedan lado a lado */}
               <div className="row g-0">
                 <div className="col-12 col-md-4">
                   <img src={b.imagen} alt={b.titulo} className="img-fluid h-100 w-100 rounded-start"
